@@ -1,0 +1,1 @@
+import{q as b,X as t,b as h,I as k,a4 as q}from"./BMT-6JCZ.js";function u(r,i){return r===i||r?.[q]===i}function c(r={},i,a,S){return b(()=>{var f,s;return t(()=>{f=s,s=[],h(()=>{r!==a(...s)&&(i(r,...s),f&&u(a(...f),r)&&i(null,...f))})}),()=>{k(()=>{s&&u(a(...s),r)&&i(null,...s)})}}),r}export{c as b};
